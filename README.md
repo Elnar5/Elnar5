@@ -20,4 +20,5 @@ Data scientist with a business background, working on **statistical modelling, f
 
 **Publication:** *The Impact of Mobile Banking on Financial Inclusion* (conference paper, 2024)
 
-📫 [LinkedIn]((https://www.linkedin.com/in/elnar-babayev/)) · elnarbabayev101@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/elnar-babayev/) 
+  elnarbabayev101@gmail.com
